@@ -1,0 +1,143 @@
+# #: is used to comment out in Git. 
+# Since, `.gitignore` file is read by Git. So, # is also used in `.gitignore` file to comment out.
+
+# * : matches anything (including nothing)
+
+# =====================================================
+# C / C++ Universal .gitignore File
+# Author: Sameer Dangaura
+# Purpose: Keep repository clean by ignoring build files
+# =====================================================
+
+
+# -----------------------------------------------------
+# Executable / Binary Files
+# -----------------------------------------------------
+# Windows executables
+*.exe
+
+# Linux / macOS executables
+*.out
+*.app
+
+# Other compiled binaries
+*.bin
+
+
+# -----------------------------------------------------
+# Object / Intermediate Files
+# -----------------------------------------------------
+# Compiled object files
+*.o
+*.obj
+*.lo
+
+
+# -----------------------------------------------------
+# Static and Dynamic Libraries
+# -----------------------------------------------------
+# Static libraries
+*.a
+*.lib
+
+# Shared / Dynamic libraries
+*.so
+*.dll
+*.dylib
+
+
+# -----------------------------------------------------
+# Debugging & Profiling Files
+# -----------------------------------------------------
+# Debug symbols (Windows / Linux)
+*.pdb
+*.dSYM/
+
+# Profiling output
+gmon.out
+
+
+# -----------------------------------------------------
+# Build & Distribution Directories
+# -----------------------------------------------------
+# Common build folders
+build/
+bin/
+dist/
+out/
+
+# CMake build directory (often used)
+cmake-build-*/
+
+
+# -----------------------------------------------------
+# CMake / Makefile Generated Files
+# -----------------------------------------------------
+# CMake cache and files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Auto-generated Makefile
+Makefile
+
+
+# -----------------------------------------------------
+# IDE / Editor Configuration Files
+# -----------------------------------------------------
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs (CLion, etc.)
+.idea/
+
+# Vim / Nano / Emacs temp files
+*.swp
+*.swo
+*~
+*.bak
+
+
+# -----------------------------------------------------
+# Logs & Temporary Files
+# -----------------------------------------------------
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+
+# -----------------------------------------------------
+# Operating System Files
+# -----------------------------------------------------
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# macOS system files
+.DS_Store
+
+
+# -----------------------------------------------------
+# Package / Dependency Managers (Optional)
+# -----------------------------------------------------
+# Conan package manager
+conan.lock
+conaninfo.txt
+
+# vcpkg
+vcpkg_installed/
+
+
+# -----------------------------------------------------
+# Coverage & Testing Files
+# -----------------------------------------------------
+# Code coverage
+*.gcda
+*.gcno
+*.gcov
+
+# Test output
+test_output/
